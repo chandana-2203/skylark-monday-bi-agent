@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local Worker development. Never commit .dev.vars.
+MONDAY_API_TOKEN=
+MONDAY_DEALS_BOARD_ID=
+MONDAY_WORK_ORDERS_BOARD_ID=
+MONDAY_API_VERSION=2026-07
+
+# Optional: deterministic answers work without an LLM.
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4.1-mini
+LLM_BASE_URL=https://api.openai.com/v1
